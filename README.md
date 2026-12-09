@@ -47,23 +47,23 @@ http://154.12.107.98:8000/play/a013
 http://190.111.23.155:9999/play/a03u
 #EXTINF:-1,CANAL ANTIGUA 
 http://190.111.23.155:9999/play/a03l
-#EXTINF:-1,CANAL 22 
-http://200.57.28.141:8540/play/a0f1
+#EXTINF:-1,Telecadena 7/4 Hon
+http://190.111.23.155:9999/play/a04q
 #EXTINF:-1, TN23
 https://ddycmnicl95kp.cloudfront.net/live/by1ualyjwslr/master.m3u8
 #EXTINF:-1,GUATEVISION 
-http://200.57.28.141:8540/play/a019
+http://190.111.23.155:9999/play/a01e
 #EXTINF:-1,TVM25 - ESA 
-http://200.57.28.141:8540/play/a05c
+http://190.111.23.155:9999/play/a04o
 #EXTINF:-1,Canal 26 - Mexico
 https://5fe2654d6127d.streamlock.net/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8
 
 #EXTINF:-1 group-title="-",CANAL 27 GT
-https://ch1-c27.duin.dev/hls/stream.m3u8
+http://190.111.23.155:9999/play/a06d
 #EXTINF:-1,Conectados con Dios
 https://cdn.oktvus.com/ConectadoConDios/tracks-v2a1/mono.ts.m3u8
 #EXTINF:-1, Enlace
-http://200.57.28.141:8540/play/a025
+http://190.111.23.155:9999/play/a029
 
 #EXTINF:-1 group-title="-",La voz de Maria
 http://45.5.118.152:8000/play/a05m/index.m3u8
