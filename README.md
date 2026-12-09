@@ -4,35 +4,35 @@
 https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8
 
 #EXTINF:-1,CANAL 2 
-http://200.57.28.141:8540/play/a041
+http://190.111.23.155:9999/play/a03q
 
 
 #EXTINF:-1,CANAL 3 EL SUPER CANAL
-http://200.57.28.141:8540/play/a03z
+http://190.111.23.155:9999/play/a03o
 
 #EXTINF:-1,CANAL 4 ESA 
-http://200.57.28.141:8540/play/a040
+http://190.111.23.155:9999/play/a03p
 
 #EXTINF:-1,CANAL 5 EL LIDER 
-http://200.57.28.141:8540/play/a042
+http://190.111.23.155:9999/play/a03r
 #EXTINF:-1,CANAL 6 ESV 
-http://200.57.28.141:8540/play/a02v
+http://190.111.23.155:9999/play/a02j
 #EXTINF:-1,CANAL 7 GT
-http://200.57.28.141:8540/play/a03y
+http://190.111.23.155:9999/play/a03n
 #EXTINF:-1,CANAL 8 
 http://200.57.28.141:8540/play/a00s
 #EXTINF:-1,Canal del Congreso 
-http://200.57.28.141:8540/play/a059
-#EXTINF:-1,CANAL 10 NIC
-http://200.57.28.141:8540/play/a0l5
+http://http://190.111.23.155:9999/play/a04k
+#EXTINF:-1,CANAL 10 ESA
+http://190.111.23.155:9999/play/a00k
 #EXTINF:-1,CANAL 11 GT
-http://200.57.28.141:8540/play/a02u
-#EXTINF:-1,CANAL 12 NIC 
-http://200.57.28.141:8540/play/a01e
+http://190.111.23.155:9999/play/a02i
+#EXTINF:-1,CANAL 12 ESA 
+http://190.111.23.155:9999/play/a02k
 #EXTINF:-1,CANAL 13 GUA 
-http://200.57.28.141:8540/play/a02t
+http://190.111.23.155:9999/play/a02h
 #EXTINF:-1,CANAL 14 MX 
-http://200.57.28.141:8540/play/a0f3
+http://190.111.23.155:9999/play/a02n
 #EXTINF:-1,Digital 15 - RD 
 http://200.57.28.141:8540/play/a030
 #EXTINF:-1,TV Maya Guatemala
