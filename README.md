@@ -38,15 +38,15 @@ http://190.111.23.155:9999/play/a02o
 #EXTINF:-1,TV Maya Guatemala
 https://5ca9af4645e15.streamlock.net/mayas/videomayas/playlist.m3u8
 #EXTINF:-1, Venevisión
-http://181.78.211.244:8005/play/a04m/index.m3u8
+http://181.78.8.199:8000/play/a0cp/index.m3u8
 #EXTINF:-1, Venevisión Internacional
 https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
 #EXTINF:-1,A3series 
 http://154.12.107.98:8000/play/a013
 #EXTINF:-1, COLOR VISION 
-http://200.57.28.141:8540/play/a046
+http://190.111.23.155:9999/play/a03u
 #EXTINF:-1,CANAL ANTIGUA 
-http://200.57.28.141:8540/play/a03w
+http://190.111.23.155:9999/play/a03l
 #EXTINF:-1,CANAL 22 
 http://200.57.28.141:8540/play/a0f1
 #EXTINF:-1, TN23
