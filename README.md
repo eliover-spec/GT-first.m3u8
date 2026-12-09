@@ -20,9 +20,9 @@ http://190.111.23.155:9999/play/a02j
 #EXTINF:-1,CANAL 7 GT
 http://190.111.23.155:9999/play/a03n
 #EXTINF:-1,CANAL 8 
-http://200.57.28.141:8540/play/a00s
+http://190.111.23.155:9999/play/a02m
 #EXTINF:-1,Canal del Congreso 
-http://http://190.111.23.155:9999/play/a04k
+http://190.111.23.155:9999/play/a04k
 #EXTINF:-1,CANAL 10 ESA
 http://190.111.23.155:9999/play/a00k
 #EXTINF:-1,CANAL 11 GT
@@ -31,10 +31,10 @@ http://190.111.23.155:9999/play/a02i
 http://190.111.23.155:9999/play/a02k
 #EXTINF:-1,CANAL 13 GUA 
 http://190.111.23.155:9999/play/a02h
-#EXTINF:-1,CANAL 14 MX 
+#EXTINF:-1,CANAL 14 NIC
 http://190.111.23.155:9999/play/a02n
 #EXTINF:-1,Digital 15 - RD 
-http://200.57.28.141:8540/play/a030
+http://190.111.23.155:9999/play/a02o
 #EXTINF:-1,TV Maya Guatemala
 https://5ca9af4645e15.streamlock.net/mayas/videomayas/playlist.m3u8
 #EXTINF:-1, Venevisión
