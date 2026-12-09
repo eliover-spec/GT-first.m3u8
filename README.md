@@ -82,11 +82,11 @@ https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8
 #EXTINF:-1, 3abn Kids
 https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 #EXTINF:-1 group-title="-",Discovery Kids LAT
-http://200.57.28.141:8540/play/a05f
+http://190.111.23.155:9999/play/a04r
 
  
 #EXTINF:-1 group-title="-", Tooncast LAT
-http://200.57.28.141:8540/play/a049
+http://190.111.23.155:9999/play/a03x
  
 #EXTINF:-1 group-title="-", CARTOON NETWORK LAT
 http://45.5.118.152:8000/play/a0bl/index.m3u8
@@ -96,7 +96,7 @@ http://181.189.142.237:40000/play/a035
  
 
 #EXTINF:0,BABYFIRST 
-http://200.57.28.141:8540/play/a03b 
+http://190.111.23.155:9999/play/a02z
  
 #EXTINF:-1 group-title="-", Disney Channel LAT
 http://190.14.10.19:16000/play/a06z/index.m3u8?hls
@@ -119,8 +119,8 @@ http://179.60.224.196:8000/play/a0ee/index.m3u8?hls
 
 
 
-#EXTINF:-1,La Red - GUA 
-http://200.57.28.141:8540/play/a05a
+#EXTINF:-1,Lar D TV - GUA 
+http://190.111.23.155:9999/play/a04l
 
 #EXTINF:-1, c10 Chiapas XHTTG-TDT
 https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
@@ -139,8 +139,7 @@ http://200.108.187.214:8000/play/a0fl/index.m3u8
 #EXTINF:-1, AZTECA 7
 http://200.108.187.214:8000/play/a0fm/index.m3u8
 
-#EXTINF:-1 group-title="-", A+ México 
-http://200.57.28.141:8540/play/a0hj
+
 
 #EXTINF:-1 group-title="-", A+ Guate 
 http://179.60.224.196:8000/play/a0e2/index.m3u8
@@ -204,7 +203,7 @@ http://45.5.118.152:8000/play/a08w/index.m3u8
 #EXTINF:-1, AMC Series 
 http://45.171.64.30:6060/play/a005/index.m3u8
 #EXTINF:-1, TNT Series Lat
-http://45.5.118.152:8000/play/a01u/index.m3u8
+http://190.111.23.155:9999/play/a01v
 
 
 
@@ -229,7 +228,7 @@ https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
 #EXTINF:-1,LoboTv
 https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
 #EXTINF:-1, EURO Channel
-http://45.5.118.152:8000/play/a03e/index.m3u8
+http://190.111.23.155:9999/play/a032
 #EXTINF:-1,E! HD 
 http://154.12.107.98:8000/play/a0ai 
 
@@ -275,23 +274,23 @@ http://154.12.107.98:8000/play/a0oc
 #EXTINF:-1, HBO HD Lat
 http://45.5.118.152:8000/play/a0bm/index.m3u8
 #EXTINF:-1, HBO 2 Lat
-http://200.57.28.141:8540/play/a013 
+http://190.111.23.155:9999/play/a018
 #EXTINF:-1, HBO Family Lat
-http://200.57.28.141:8540/play/a015
+http://190.111.23.155:9999/play/a01a
 #EXTINF:-1, HBO PLUS LAT
-http://200.57.28.141:8540/play/a014 
+http://190.111.23.155:9999/play/a019
 #EXTINF:-1, HBO XTREME LAT
-http://200.57.28.141:8540/play/a016
+http://190.111.23.155:9999/play/a01b
 #EXTINF:-1, SPACE Lat
 http://45.5.118.152:8000/play/a01t/index.m3u8
 #EXTINF:-1, CineMax Lat
-http://200.57.28.141:8540/play/a05u
+http://190.111.23.155:9999/play/a059
 #EXTINF:-1, Multipremier
 http://45.5.118.152:8000/play/a096/index.m3u8
 #EXTINF:-1, TCM Lat
 http://45.5.118.152:8000/play/a03q/index.m3u8
 #EXTINF:-1, TNT Lat
-http://200.57.28.141:8540/play/a020
+http://190.111.23.155:9999/play/a023
 #EXTINF:-1, Sony HD
 http://154.12.107.98:8000/play/a0bv
 #EXTINF:-1, Sony Movies HD Lat
@@ -339,14 +338,8 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 #EXTINF:-1, Red Bull
 https://play.redbull.com/main/v1/rbtv/es_CL/cl/personal_computer/http/rrn:content:video-channels:f4aa4fe4-5ce6-4b1c-a60b-abc6f21f16d0.m3u8?device_group=group_5
 
-#EXTINF:-1, GAME TOON
-http://200.108.187.214:8000/play/a0kv/index.m3u8
-
-
-#EXTINF:-1,Sky Sports Golf  
-http://nocable.cc:8080/1017@sbm.com/8080@4021/35240
 #EXTINF:-1, Liga MX
-http://45.228.234.62:8000/play/a00g/index.m3u8
+http://190.111.23.155:9999/play/a06g
 #EXTINF:-1, Eventos- SKY-TUDN Events
 http://45.5.118.152:8000/play/a08f/index.m3u8
 
@@ -354,22 +347,20 @@ http://45.5.118.152:8000/play/a08f/index.m3u8
 http://45.228.233.222:8000/play/a02v
 
 #EXTINF:-1, FOX 
-http://190.61.101.11:7050/play/a0a4/index.m3u8?hls
+http://190.111.23.155:9999/play/a054
 #EXTINF:-1, FOX Costa Rica
 http://45.228.233.222:8000/play/a02v
-#EXTINF:-1, FOX Premiere League 
-http://190.61.101.11:7050/play/a08w/index.m3u8?hls
+
 #EXTINF:-1, TUDN
 http://nocable.cc:8080/1017@sbm.com/8080@4021/11885
 
 #EXTINF:-1, TUDN MX
-http://190.61.101.11:7050/play/a04m/index.m3u8?hls
-#EXTINF:-1, TUDN Zoom MX
-http://45.5.118.152:8000/play/a08n/index.m3u8
+http://190.111.23.155:9999/play/a06l
+
 #EXTINF:-1, CLARO Sports
 http://45.171.64.30:2000/play/a053/index.m3u8?hls
 #EXTINF:-1, Claro Sports 2
-http://200.57.28.141:8540/play/a00z
+http://190.111.23.155:9999/play/a014
 
 #EXTINF:-1, Liga Movistar
 http://38.188.186.47:4000/play/Ji198/index.m3u8
@@ -403,9 +394,9 @@ http://45.5.118.152:8000/play/a08k/index.m3u8
 #EXTINF:-1 group-title="-", Telehit
 http://45.5.118.152:8000/play/a08r/index.m3u8
 #EXTINF:-1,HTV 
-http://200.57.28.141:8540/play/a03p
+http://190.111.23.155:9999/play/a03e
 #EXTINF:-1,CONCERT CHANNEL 
-http://200.57.28.141:8540/play/a05q
+http://190.111.23.155:9999/play/a055
 #EXTINF:-1,mb Dance
 http://88.212.15.93:80/live/mb_dance/index.m3u8
 #EXTINF:-1,mb Setzy
