@@ -15,8 +15,10 @@ http://190.111.23.155:9999/play/a03p
 
 #EXTINF:-1,CANAL 5 EL LIDER 
 http://190.111.23.155:9999/play/a03r
-#EXTINF:-1,CANAL 6 ESV 
-http://190.111.23.155:9999/play/a02j
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/canal6hn/picture?width=200&height=200" group-title="Canal 6 Honduras",Canal 6 Honduras
+https://video.dataserv.cc:3910/live/canal6honduraslive.m3u8
+
+
 #EXTINF:-1,CANAL 7 GT
 http://190.111.23.155:9999/play/a03n
 #EXTINF:-1,CANAL 8 
@@ -119,6 +121,8 @@ http://179.60.224.196:8000/play/a0ee/index.m3u8?hls
 
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/CanalExtremadura/picture?width=200&height=200" group-title="Infantiles" tvg-name="Infantil (Canal Extremadura)",Infantil (Canal Extremadura)
 https://cdn-canalextremadura.watchity.net/fast2/master.m3u8
+#EXTINF:-1,CANAL 6 ESV 
+http://190.111.23.155:9999/play/a02j
 
 
 #EXTINF:-1,Lar D TV - GUA 
@@ -531,6 +535,16 @@ https://ingest2-video.streaming-pro.com/canalterrassa/stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/tacdotze/picture?width=200&height=200" group-title="TAC 12",TAC 12
 https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/canal11hn/picture?width=200&height=200" group-title="Canal 11 Honduras",Canal 11 Honduras
+https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/WTVNicaraguacanal20/picture?width=200&height=200" group-title="WTV Nicaragua",WTV Nicaragua
+https://cloudvideo.servers10.com:8081/8130/index.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/MultimediosCR/picture?width=200&height=200" group-title="TeleDiario Costa Rica",TeleDiario Costa Rica
+https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/wiprtv/picture?width=200&height=200" group-title="WIPR Puerto Rico",WIPR Puerto Rico
+https://streamwipr.pr/hls/stream/index.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/tvcultura/picture?width=200&height=200" group-title="TV Cultura Brasil",TV Cultura Brasil PT
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1,USA: ABC
 http://nocable.cc:8080/1017@sbm.com/8080@4021/22990
 #EXTINF:-1,US abc7 (WLS) Chicago 
