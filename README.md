@@ -266,6 +266,10 @@ http://45.5.118.152:8000/play/a01w/index.m3u8
 http://154.12.107.98:8000/play/a0a1 
 #EXTINF:-1,Wild Earth
 https://wildearth-xumo.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/ChinaGlobalTVNetwork/picture?width=200&height=200" group-title="CGTN News China",CGTN News China EN
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/ChinaGlobalTVNetwork/picture?width=200&height=200" group-title="CGTN Documentary China",CGTN Documentary China EN
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 
 #EXTINF:-1, STAR CHANNEL Lat
 http://45.5.118.152:8000/play/a04m/index.m3u8
