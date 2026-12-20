@@ -114,14 +114,14 @@ http://179.60.224.196:8000/play/a0e9/index.m3u8?hls
 #EXTINF:-1 group-title="-", Nick Jr. Lat
 http://190.60.46.228:8888/play/a02v/index.m3u8
  
-#EXTINF:-1 group-title="-", ANIMASH LAT
-http://38.210.105.10:8000/play/a07p/index.m3u8
+
  
 #EXTINF:-1 group-title="-", Cartoonito LAT
 http://179.60.224.196:8000/play/a0ee/index.m3u8?hls
 
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/CanalExtremadura/picture?width=200&height=200" group-title="Infantiles" tvg-name="Infantil (Canal Extremadura)",Infantil (Canal Extremadura)
 https://cdn-canalextremadura.watchity.net/fast2/master.m3u8
+
 
 
 
@@ -673,6 +673,9 @@ http://nocable.cc:8080/1017@sbm.com/8080@4021/10255
 
 #EXTINF:-1,FOOD NETWORK
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
+
+#EXTINF:-1, US FOX
+http://23.237.104.27:8080/USA_FOX/index.m3u8
 #EXTINF:-1,FoxNews NY
 http://206.212.244.71:8080/1017@sbm.com/8080@4021/1818
 #EXTINF:-1,Fox.Sports.1 
