@@ -15,8 +15,9 @@ http://190.111.23.155:9999/play/a03p
 
 #EXTINF:-1,CANAL 5 EL LIDER 
 http://190.111.23.155:9999/play/a03r
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/canal6hn/picture?width=200&height=200" group-title="Canal 6 Honduras",Canal 6 Honduras
-https://canal6hn.com/en-vivo/
+
+#EXTINF:-1,CANAL 6 ESV 
+http://190.111.23.155:9999/play/a02j
 
 
 #EXTINF:-1,CANAL 7 GT
@@ -121,8 +122,7 @@ http://179.60.224.196:8000/play/a0ee/index.m3u8?hls
 
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/CanalExtremadura/picture?width=200&height=200" group-title="Infantiles" tvg-name="Infantil (Canal Extremadura)",Infantil (Canal Extremadura)
 https://cdn-canalextremadura.watchity.net/fast2/master.m3u8
-#EXTINF:-1,CANAL 6 ESV 
-http://190.111.23.155:9999/play/a02j
+
 
 
 #EXTINF:-1,Lar D TV - GUA 
@@ -644,8 +644,7 @@ http://206.212.244.71:8080/1017@sbm.com/8080@4021/11868
 
 #EXTINF:-1,US Destination America (A)
 http://206.212.244.71:8080/1017@sbm.com/8080@4021/14222
-#EXTINF:-1,Canada Discovery Channel 
-http://206.212.244.71:8080/1017@sbm.com/8080@4021/57252
+
 #EXTINF:-1,US Discovery Channel (East)
 http://206.212.244.71:8080/1017@sbm.com/8080@4021/46720
 
