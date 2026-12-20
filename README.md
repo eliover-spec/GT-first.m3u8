@@ -16,7 +16,7 @@ http://190.111.23.155:9999/play/a03p
 #EXTINF:-1,CANAL 5 EL LIDER 
 http://190.111.23.155:9999/play/a03r
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/canal6hn/picture?width=200&height=200" group-title="Canal 6 Honduras",Canal 6 Honduras
-https://video.dataserv.cc:3910/live/canal6honduraslive.m3u8
+https://canal6hn.com/en-vivo/
 
 
 #EXTINF:-1,CANAL 7 GT
