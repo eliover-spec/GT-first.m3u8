@@ -792,17 +792,14 @@ http://206.212.244.71:8080/1017@sbm.com/8080@4021/46214
 http://206.212.244.71:8080/1017@sbm.com/8080@4021/13219
 #EXTINF:-1,US Showtime Extreme (East) (SP)
 http://206.212.244.71:8080/1017@sbm.com/8080@4021/13220
-#EXTINF:-1,US Showtime Family Zone (East) 
-http://206.212.244.71:8080/1017@sbm.com/8080@4021/13481
+
 #EXTINF:-1,US Showtime Women (East) (H)
 http://206.212.244.71:8080/1017@sbm.com/8080@4021/17778
-#EXTINF:-1,US Smithsonian Channel (East)   
-http://206.212.244.71:8080/1017@sbm.com/8080@4021/31150
+#EXTINF:-1,US Smithsonian Channel (East)  http://206.212.244.71:8080/1017@sbm.com/8080@4021/31150
 #EXTINF:-1,US SONY Movies FHD 
 http://206.212.244.71:8080/1017@sbm.com/8080@4021/2214
 
-#EXTINF:-1,US Spectrum SportsNet Lakers (FHD) 
-http://206.212.244.71:8080/1017@sbm.com/8080@4021/21842
+
 #EXTINF:-1,US Sportsnet New York (SNY) (A)
 http://206.212.244.71:8080/1017@sbm.com/8080@4021/20938
 #EXTINF:-1,US Sportsman Channel (A)
@@ -816,8 +813,7 @@ https://2d006483e2aa43fe812f7b464cb2916d.mediatailor.us-east-1.amazonaws.com/v1/
 
 #EXTINF:-1,US Starz East (S)
 http://206.212.244.71:8080/1017@sbm.com/8080@4021/9299
-#EXTINF:-1,US Starz Encore Westerns (East) 
-http://206.212.244.71:8080/1017@sbm.com/8080@4021/16263
+
 #EXTINF:-1,US Starz in Black (East) (H)
 http://206.212.244.71:8080/1017@sbm.com/8080@4021/17779
 #EXTINF:-1,US Starz West (S)
@@ -830,8 +826,7 @@ http://206.212.244.71:8080/1017@sbm.com/8080@4021/46685
 http://206.212.244.71:8080/1017@sbm.com/8080@4021/21895
 #EXTINF:-1,US TBS 
 http://206.212.244.71:8080/1017@sbm.com/8080@4021/20867
-#EXTINF:-1,US Tennis Channel
-http://206.212.244.71:8080/1017@sbm.com/8080@4021/20184
+
 #EXTINF:-1,US The Weather Channel (A)
 http://206.212.244.71:8080/1017@sbm.com/8080@4021/18926
 
