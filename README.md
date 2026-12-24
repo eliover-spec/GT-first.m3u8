@@ -130,8 +130,7 @@ http://190.111.23.155:9999/play/a04l
 
 #EXTINF:-1, c10 Chiapas XHTTG-TDT
 https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
-#EXTINF:-1, c10 Zacatecas
-https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
+
 #EXTINF:-1 group-title="-", Distrito Comedia
 http://45.186.106.207:8000/play/a038/index.m3u8
 
@@ -140,10 +139,7 @@ https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
 #EXTINF:-1,Visión TV
 https://cloudvideo.servers10.com:8081/8016/index.m3u8
 
-#EXTINF:-1, 5mexicano
-http://200.108.187.214:8000/play/a0fl/index.m3u8
-#EXTINF:-1, AZTECA 7
-http://200.108.187.214:8000/play/a0fm/index.m3u8
+
 
 
 
@@ -155,7 +151,7 @@ http://45.5.118.152:8000/play/a03v/index.m3u8
 
 #EXTINF:-1, El Gourmet
 http://45.5.118.152:8000/play/a03g/index.m3u8
-#EXTINF:11,Golf Channel HD 
+#EXTINF:11,Golf Channel LAT
 http://154.12.107.98:8000/play/a0ct
 #EXTINF:-1,HGTV 
 http://154.12.107.98:8000/play/a088
@@ -191,8 +187,7 @@ https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_5
 #EXTINF:-1, TELEMUNDO 51 MIAMI
 http://nocable.cc:8080/1017@sbm.com/8080@4021/56410
 
-#EXTINF:-1,US Telemundo (WSNS) Chicago
-http://nocable.cc:8080/1017@sbm.com/8080@4021/120691
+
 
 #EXTINF:-1,US Telemundo (KUTU) Tulsa 
 http://nocable.cc:8080/1017@sbm.com/8080@4021/120768
@@ -342,9 +337,6 @@ https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
 #EXTINF:-1, Red Bull TV ES
 https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
 
-#EXTINF:-1, Red Bull Australia
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
-
 #EXTINF:-1, Red Bull
 https://play.redbull.com/main/v1/rbtv/es_CL/cl/personal_computer/http/rrn:content:video-channels:f4aa4fe4-5ce6-4b1c-a60b-abc6f21f16d0.m3u8?device_group=group_5
 
@@ -361,9 +353,6 @@ http://190.111.23.155:9999/play/a054
 #EXTINF:-1, FOX Costa Rica
 http://45.228.233.222:8000/play/a02v
 
-#EXTINF:-1, TUDN
-http://nocable.cc:8080/1017@sbm.com/8080@4021/11885
-
 #EXTINF:-1, TUDN MX
 http://190.111.23.155:9999/play/a06l
 
@@ -372,7 +361,7 @@ http://45.171.64.30:2000/play/a053/index.m3u8?hls
 #EXTINF:-1, Claro Sports 2
 http://190.111.23.155:9999/play/a014
 
-#EXTINF:-1, Liga Movistar
+#EXTINF:-1, ESPN DEPORTES
 http://38.188.186.47:4000/play/Ji198/index.m3u8
 
 #EXTINF:-1 group-title="-", Lat ESPN HD
@@ -425,8 +414,7 @@ https://d1cj21il6keqa2.cloudfront.net/playlist.m3u8
 https://amg00056-amg00056c26-rakuten-uk-3236.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1,Vevo Pop UK
 https://d2n3779oy6efpi.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="La2.TV" tvg-logo="https://graph.facebook.com/la2detve/picture?width=200&height=200" group-title="Generalistas" tvg-name="La 2",La 2
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618
+
 #EXTINF:-1 tvg-id="BOM.TV" tvg-logo="https://pbs.twimg.com/profile_images/1450728866377568257/B8HFyLJe_200x200.jpg" group-title="Generalistas" tvg-name="BOM Cine",BOM Cine
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:-1 tvg-id="Squirrel.TV" tvg-logo="https://pbs.twimg.com/profile_images/1868605710218514432/98bLWAHa_200x200.jpg" group-title="Generalistas" tvg-name="Squirrel",Squirrel
@@ -435,8 +423,7 @@ https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
 https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 #EXTINF:-1 tvg-id="ElToroTV.TV" tvg-logo="https://graph.facebook.com/eltorotv.es/picture?width=200&height=200" group-title="Generalistas" tvg-name="El Toro TV",El Toro TV
 https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
-#EXTINF:-1 tvg-id="13.TV" tvg-logo="https://graph.facebook.com/TRECEtves/picture?width=200&height=200" group-title="Generalistas" tvg-name="TRECE",TRECE
-https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Euronews.TV" tvg-logo="https://graph.facebook.com/es.euronews/picture?width=200&height=200" group-title="Informativos" tvg-name="Euronews",Euronews
 https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="ElPais.TV" tvg-logo="https://graph.facebook.com/elpais/picture?width=200&height=200" group-title="Informativos" tvg-name="El País",El País
@@ -454,8 +441,7 @@ https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
 #EXTINF:-1 tvg-id="Nautical_Channel.TV" tvg-logo="https://graph.facebook.com/nauticalchannelesp/picture?width=200&height=200" group-title="Deportivos" tvg-name="Nautical Channel",Nautical Channel
 https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/ytc/AMLnZu_Hd2WYs49wYCBMAphVpvvpBzd-EJFU8XFQgccPIw=s200" group-title="¡HOLA! Play",¡HOLA! Play
-https://hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6433/master.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/canalsurradioytv/picture?width=200&height=200" group-title="Canal Sur Andalucía",Canal Sur Andalucía
 https://live-24-canalsur.interactvty.pro/9bb0f4edcb8946e79f5017ddca6c02b0/74cdbd1b401a7598ab8f3e9b5652c9909daa60dd4f6f96f28396a3f1cfd926f2.m3u8
@@ -466,27 +452,18 @@ https://rtva-channel42.flumotion.cloud/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200" group-title="7TV Andalucía",7TV Andalucía
 https://especial7tv.gestec-video.com/hls/regional.m3u8
 
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200" group-title="7TV Cádiz",7TV Cádiz
-https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200" group-title="7TV Cádiz",7TV Cádiz
-https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8
-
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200" group-title="7TV Málaga",7TV Málaga
-https://streaming004.gestec-video.com/hls/7TVMALAGA.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200" group-title="7TV Sevilla",7TV Sevilla
-https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/101tvmalaga/picture?width=200&height=200" group-title="101TV Málaga Cofrade",101TV Málaga Cofrade
-https://liveingesta318.cdnmedia.tv/101weblive/smil:CofradeMalaga.smil/playlist.m3u8
+
+
+
 
 
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/107654981928274/picture?width=200&height=200" group-title="Almería 24h TV",Almería 24h TV
 https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/ondacadiz/picture?width=200&height=200" group-title="Onda Cádiz",Onda Cádiz
 https://ondacadiztv.es:30443/octv/directo_multi/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/ondacadiz/picture?width=200&height=200" group-title="Onda Cádiz",Onda Cádiz
-https://ondacadiztv.es:30443/octv/24h/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/8tvcadiz/picture?width=200&height=200" group-title="8TV Sierra de Cádiz",8TV Sierra de Cádiz
 https://s.emisoras.tv:8081/sierradecadiz/index.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/8tvcadiz/picture?width=200&height=200" group-title="8TV Chiclana",8TV Chiclana
@@ -499,14 +476,9 @@ https://nimble.tuyapro.es/app/tv/playlist.m3u8
 https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKb6DZpbxOMbN_VANCdenLck4ceg7gxMk5tnkjmM=s200" group-title="Andalucía Cocina",Andalucía Cocina
 https://cloud.fastchannel.es/mic/manifiest/hls/acocina/acocina.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/Teleonuba/picture?width=200&height=200" group-title="Teleonuba",Teleonuba
-https://5f71743aa95e4.streamlock.net:1936/Teleonuba/endirecto/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/101TVSevilla/picture?width=200&height=200" group-title="101TV Sevilla",101TV Sevilla
-https://liveingesta318.cdnmedia.tv/101televisionlive/smil:sevillaott.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/101TVSevilla/picture?width=200&height=200" group-title="101TV Sevilla Cofrade",101TV Sevilla Cofrade
-https://liveingesta318.cdnmedia.tv/101weblive/smil:CofradeSevilla.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/101tvgranada/picture?width=200&height=200" group-title="101TV Granada",101TV Granada
-https://liveingesta318.cdnmedia.tv/101weblive/smil:granada.smil/playlist.m3u8
+
+
+
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/canalcosta/picture?width=200&height=200" group-title="CanalCosta",CanalCosta
 https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/condavision/picture?width=200&height=200" group-title="Condavisión",Condavisión
@@ -519,23 +491,18 @@ https://limited2.todostreaming.es/live/m95-livestream.m3u8
 https://cloudvideo.servers10.com:8081/8022/index.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/canal45television/picture?width=200&height=200" group-title="Canal 45 TV",Canal 45 TV
 https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/Costanoroestetv/picture?width=200&height=200" group-title="Costa Noroeste TV",Costa Noroeste TV
-https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8
+
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/CanalMalagaRTVMunicipal/picture?width=200&height=200" group-title="Canal Málaga",Canal Málaga
 https://canalmalaga-tv-live.flumotion.com/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/101tvAntequera/picture?width=200&height=200" group-title="101TV Antequera",101TV Antequera
-https://liveingesta318.cdnmedia.tv/101weblive/smil:antequera.smil/playlist.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://www.bondiatv.org/img/icon/apple-touch-icon.png" group-title="Bon Dia TV",Bon Dia TV
 https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/betevecat/picture?width=200&height=200" group-title="betevé",betevé
-https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/canalreus.cat/picture?width=200&height=200" group-title="Canal Reus",Canal Reus
-https://ingest2-video.streaming-pro.com/creus/stream/playlist.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/empordatv/picture?width=200&height=200" group-title="Empordà TV",Empordà TV
 https://video3.lhdserver.es/empordatv2/live.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/canalterrassa/picture?width=200&height=200" group-title="Canal Terrassa",Canal Terrassa
-https://ingest2-video.streaming-pro.com/canalterrassa/stream/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/tacdotze/picture?width=200&height=200" group-title="TAC 12",TAC 12
 https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
 
